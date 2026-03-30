@@ -368,11 +368,3 @@ The project is split into `frontend/` and `backend/` for clean structure and eas
 - Public GitHub repository ready for submission
 
 ---
-
-## Demo Video
-
-Add your Loom or video link here before submission:
-
-```text
-https://your-video-link-here
-```
