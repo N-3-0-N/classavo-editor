@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+staticfiles/
+
+# Env
+.env
+
+# Migrations (keep __init__.py, ignore generated files if preferred)
+# We keep migrations committed so deployments work out of the box
